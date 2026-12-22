@@ -1,0 +1,7 @@
+{
+  "store": "store.json",
+  "fixed": {
+    "newsletter/hashtags-none": "No hashtags in the newsletter."
+  },
+  "phrases": ["in today's fast-paced world", "the key takeaway", "game changer", "here's the thing", "the results speak for themselves"]
+}
