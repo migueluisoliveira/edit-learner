@@ -1,0 +1,22 @@
+{
+  "name": "edit-learner",
+  "version": "0.1.0",
+  "description": "Learns writing rules from the edits a person makes to AI drafts. A reader reports, code counts, and every rule keeps the edits behind it.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "edit-learner": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
