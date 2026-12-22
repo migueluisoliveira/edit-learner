@@ -1,6 +1,6 @@
 # edit-learner
 
-Learns writing rules from the edits a person makes to AI drafts. Give it the draft and the text you ended up with. When you make the same change twice, it becomes a rule for the writer's next prompt. When you stop making it, or start doing the opposite, the rule goes away again.
+Learns writing rules from the edits a person makes to AI drafts. Give it the draft and the text you ended up with. When you make the same change twice, it becomes a rule for the writer's next prompt. When you start doing the opposite, the rule goes away again.
 
 Finding a pattern in an edit is the easy part. The hard part is not learning too much: a rule from one odd edit, a rule you gave up months ago, or two rules that say the opposite of each other.
 
